@@ -1,0 +1,27 @@
+[project]
+name = "lai"
+version = "0.1.0"
+description = ""
+authors = [
+    { name = "Nicolas Metivier", email = "nicolas.a.metivier@gmail.com" },
+]
+readme = "README.md"
+requires-python = ">=3.14,<4.0.0"
+dependencies = [
+    "langchain (>=1.4.8,<2.0.0)",
+    "langchain-ollama (>=1.1.0,<2.0.0)",
+    "chromadb (>=1.5.9,<2.0.0)",
+    "langchain-community (>=0.4.2,<0.5.0)",
+    "langchain-chroma (>=1.1.0,<2.0.0)",
+    "sentence-transformers (>=6.2.0,<7.0.0)",
+]
+
+[tool.poetry]
+packages = [{ include = "lai", from = "src" }]
+
+[tool.poetry.scripts]
+main = "lai.main:main"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
